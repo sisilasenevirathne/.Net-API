@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <EncryptedPassword />
+    <History>True|2023-12-14T11:29:09.8168375Z;True|2023-12-14T16:56:17.4420180+05:30;True|2023-12-14T16:44:11.6279792+05:30;True|2023-12-14T16:41:05.7208462+05:30;True|2023-12-01T15:10:48.7249558+05:30;True|2023-12-01T15:03:13.0654490+05:30;False|2023-12-01T15:01:40.2107065+05:30;False|2023-12-01T15:00:35.2305409+05:30;True|2023-12-01T14:59:52.2648299+05:30;False|2023-12-01T14:58:48.7905232+05:30;True|2023-12-01T14:57:36.4053252+05:30;True|2023-12-01T14:57:19.3579902+05:30;</History>
+    <LastFailureDetails />
+  </PropertyGroup>
+  <ItemGroup>
+    <DestinationConnectionStrings Include="MyConn">
+      <Value>Data Source=db1.tkse.lk%3bInitial Catalog=Area51%3bUser ID=Area51%3bPassword=D%40e5XGnULj%3bConnect Timeout=30%3bEncrypt=False%3bTrustServerCertificate=False%3bApplicationIntent=ReadWrite%3bMultiSubnetFailover=False</Value>
+    </DestinationConnectionStrings>
+  </ItemGroup>
+  <ItemGroup>
+    <EFMigrations Include="UOJ.SmartController.API.Models.DB.SmartControllerDBContext">
+      <Value>Data Source=db1.tkse.lk%3bInitial Catalog=Area51%3bUser ID=Area51%3bPassword=D%40e5XGnULj%3bConnect Timeout=30%3bEncrypt=False%3bTrustServerCertificate=False%3bApplicationIntent=ReadWrite%3bMultiSubnetFailover=False</Value>
+    </EFMigrations>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!--
+https://go.microsoft.com/fwlink/?LinkID=208121.
+-->
+<Project>
+  <PropertyGroup>
+    <History>True|2023-12-01T07:12:57.2983400Z;True|2023-12-01T12:41:58.4203213+05:30;</History>
+    <LastFailureDetails />
+    <TimeStampOfAssociatedLegacyPublishXmlFile />
+    <EncryptedPassword />
+  </PropertyGroup>
+  <ItemGroup>
+    <DestinationConnectionStrings Include="MyConn">
+      <Value>Data Source=db1.tkse.lk%3bInitial Catalog=Area51%3bUser ID=Area51%3bPassword=D%40e5XGnULj%3bConnect Timeout=30%3bEncrypt=False%3bTrustServerCertificate=False%3bApplicationIntent=ReadWrite%3bMultiSubnetFailover=False</Value>
+    </DestinationConnectionStrings>
+  </ItemGroup>
+  <ItemGroup>
+    <EFMigrations Include="UOJ.SmartController.API.Models.DB.SmartControllerDBContext">
+      <Value>Data Source=db1.tkse.lk%3bInitial Catalog=Area51%3bUser ID=Area51%3bPassword=D%40e5XGnULj%3bConnect Timeout=30%3bEncrypt=False%3bTrustServerCertificate=False%3bApplicationIntent=ReadWrite%3bMultiSubnetFailover=False</Value>
+    </EFMigrations>
+  </ItemGroup>
+</Project>
